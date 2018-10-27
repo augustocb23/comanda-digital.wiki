@@ -42,6 +42,6 @@
 Devem ser atualizadas ao longo da semana e podem não estar disponíveis (página de erro `HTTP 404`)
 
 - [x] Página de erro personalizada
-- [ ] Grupos de usuários e permissões (página funcionários)
+- [x] Grupos de usuários e permissões (página funcionários)
 - [ ] Botão `Ver todas` (página principal)
 - [ ] Acesso para clientes (link na página de login)
