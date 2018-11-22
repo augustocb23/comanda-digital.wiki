@@ -44,4 +44,4 @@ Devem ser atualizadas ao longo da semana e podem não estar disponíveis (págin
 - [x] Página de erro personalizada
 - [x] Grupos de usuários e permissões (página funcionários)
 - [x] Botão `Ver todas` (página principal)
-- [ ] Acesso para clientes (link na página de login)
+- [x] Acesso para clientes (link na página de login)
